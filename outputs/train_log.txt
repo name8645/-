@@ -1,0 +1,24 @@
+==============================================================================
+设备: cuda  训练集: 400  验证集: 80
+Epochs: 15  Batch: 16  LR: 0.001  输入: 3x128x128
+==============================================================================
+模型参数量: 0.48 M
+
+Epoch [01/15]  train loss 0.4953  acc 0.9012  iou 0.6217  |  val loss 0.5424  acc 0.8622  iou 0.2073  dice 0.3434  |  2.5s  *best
+Epoch [02/15]  train loss 0.3772  acc 0.9751  iou 0.8686  |  val loss 0.3401  acc 0.9778  iou 0.8763  dice 0.9341  |  1.7s  *best
+Epoch [03/15]  train loss 0.3112  acc 0.9805  iou 0.8936  |  val loss 0.2846  acc 0.9878  iou 0.9317  dice 0.9647  |  1.7s  *best
+Epoch [04/15]  train loss 0.2518  acc 0.9862  iou 0.9226  |  val loss 0.2387  acc 0.9730  iou 0.8636  dice 0.9268  |  1.7s
+Epoch [05/15]  train loss 0.2010  acc 0.9914  iou 0.9508  |  val loss 0.1915  acc 0.9876  iou 0.9308  dice 0.9642  |  1.6s
+Epoch [06/15]  train loss 0.1662  acc 0.9915  iou 0.9511  |  val loss 0.1538  acc 0.9898  iou 0.9429  dice 0.9706  |  1.7s  *best
+Epoch [07/15]  train loss 0.1428  acc 0.9889  iou 0.9365  |  val loss 0.1497  acc 0.9845  iou 0.9158  dice 0.9561  |  1.7s
+Epoch [08/15]  train loss 0.1218  acc 0.9899  iou 0.9423  |  val loss 0.1097  acc 0.9904  iou 0.9458  dice 0.9722  |  1.7s  *best
+Epoch [09/15]  train loss 0.0975  acc 0.9937  iou 0.9634  |  val loss 0.1168  acc 0.9816  iou 0.9027  dice 0.9489  |  1.7s
+Epoch [10/15]  train loss 0.0834  acc 0.9939  iou 0.9645  |  val loss 0.0887  acc 0.9915  iou 0.9519  dice 0.9754  |  1.8s  *best
+Epoch [11/15]  train loss 0.0766  acc 0.9922  iou 0.9550  |  val loss 0.0782  acc 0.9897  iou 0.9409  dice 0.9696  |  1.7s
+Epoch [12/15]  train loss 0.0635  acc 0.9949  iou 0.9702  |  val loss 0.0715  acc 0.9920  iou 0.9538  dice 0.9764  |  1.9s  *best
+Epoch [13/15]  train loss 0.0546  acc 0.9961  iou 0.9775  |  val loss 0.0605  acc 0.9926  iou 0.9575  dice 0.9783  |  1.8s  *best
+Epoch [14/15]  train loss 0.0481  acc 0.9962  iou 0.9778  |  val loss 0.0565  acc 0.9927  iou 0.9583  dice 0.9787  |  1.7s  *best
+Epoch [15/15]  train loss 0.0470  acc 0.9947  iou 0.9694  |  val loss 0.0489  acc 0.9928  iou 0.9586  dice 0.9788  |  1.7s  *best
+==============================================================================
+训练完成，最优验证 IoU = 0.9586，模型已保存至 D:\DeepLearningCode\目标分割\outputs\best_unet.pth
+曲线已保存: D:\DeepLearningCode\目标分割\outputs\loss_curve.png
