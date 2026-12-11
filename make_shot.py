@@ -13,8 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 LOG_PATH = os.path.join(ROOT, "outputs", "train_log.txt")
 OUT_PATH = os.path.join(ROOT, "outputs", "train_console.png")
 
-FONT_PATH = "C:/Windows/Fonts/consola.ttf"   # Consolas（英文/数字）
-CJK_FONT_PATH = "C:/Windows/Fonts/msyh.ttc"  # 微软雅黑（中文兜底）
+FONT_PATH = "consola.ttf"   # Consolas（英文/数字），按字体名查找，不绑定本机路径
+CJK_FONT_PATH = "msyh.ttc"  # 微软雅黑（中文兜底）
 FONT_SIZE = 15
 LINE_GAP = 7
 

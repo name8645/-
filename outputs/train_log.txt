@@ -20,5 +20,5 @@ Epoch [13/15]  train loss 0.0546  acc 0.9961  iou 0.9775  |  val loss 0.0605  ac
 Epoch [14/15]  train loss 0.0481  acc 0.9962  iou 0.9778  |  val loss 0.0565  acc 0.9927  iou 0.9583  dice 0.9787  |  1.7s  *best
 Epoch [15/15]  train loss 0.0470  acc 0.9947  iou 0.9694  |  val loss 0.0489  acc 0.9928  iou 0.9586  dice 0.9788  |  1.7s  *best
 ==============================================================================
-训练完成，最优验证 IoU = 0.9586，模型已保存至 D:\DeepLearningCode\目标分割\outputs\best_unet.pth
-曲线已保存: D:\DeepLearningCode\目标分割\outputs\loss_curve.png
+训练完成，最优验证 IoU = 0.9586，模型已保存至 outputs/best_unet.pth
+曲线已保存: outputs/loss_curve.png
